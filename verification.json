@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "test": "T1",
+      "byte_identical": true,
+      "size": [
+        1400,
+        1400
+      ],
+      "sha256": "3eca7bb76dcb6810ec9ff4785a99bbeaf1da794f7cf9f12cc567c2e1884c3820"
+    },
+    {
+      "test": "T2",
+      "byte_identical": true,
+      "size": [
+        1400,
+        1400
+      ],
+      "sha256": "cf6ca1862ac03d05d55a38ee9b7097beb6a83d7336e065366fe83b2fa4fd557c"
+    }
+  ],
+  "T3": {
+    "exit_code": 2,
+    "output_exists": false
+  },
+  "tracked_files_unchanged": true
+}

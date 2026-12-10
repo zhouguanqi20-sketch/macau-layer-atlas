@@ -1,0 +1,40 @@
+{
+  "step": "macau-layer-atlas / T3 AI 質感延伸",
+  "tool": "ImageGen 參考圖編輯",
+  "input": {
+    "file": "examples/input/v7-rhino-perspective.png",
+    "sha256": "1589c79f6277afe7195cd296f09d639c0fd45a5aa731d5adcce9c182f61198cb",
+    "size": [
+      550,
+      420
+    ]
+  },
+  "source": {
+    "file": "航照與場地模型.jpg",
+    "sha256": "750152ee0fa6390ec8073fc761fe056731dfc3abcdff16bbf706994a933339c7",
+    "size": [
+      1055,
+      671
+    ]
+  },
+  "source_crop_pixels": {
+    "top": 190,
+    "left": 365,
+    "width": 550,
+    "height": 420
+  },
+  "output": {
+    "file": "examples/output/v7-ai-sunset.png",
+    "sha256": "2b7890c0923f80f4dcb116ab3fe6b3d4d3ee31cb77296f2c9d9abf2c6a526d90",
+    "size": [
+      1436,
+      1095
+    ]
+  },
+  "request": "沿 V7 斜俯視構圖，呈現石材、玻璃、鋪面、夕陽側光與少量遊客",
+  "check": {
+    "visual": "可辨認中央圍合、兩處水域、左側低層量體以及前景綠地。夕陽、材質、水面反射和人物均可見。",
+    "limits": "局部高度、立面、鋪面及人物位置有生成差異，前景有人物靠近草地。表現用途，幾何以 V7 原模型為準。",
+    "scope": "本次 Codex 會話依 Skill 規則呼叫 ImageGen。既有獨立 CLI 復測驗證路線 A。"
+  }
+}

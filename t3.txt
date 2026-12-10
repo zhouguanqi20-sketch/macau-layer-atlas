@@ -1,0 +1,3 @@
+usage: render.py [-h] model {context,open} output
+render.py: error: 需要现存的 .3dm 输入模型
+exit=2

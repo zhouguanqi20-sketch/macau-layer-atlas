@@ -1,0 +1,8 @@
+Codex CLI 0.155.0，2026-12-10。
+显式请求：使用 $macau-layer-atlas。读取本仓库的 SKILL.md，按规则以 examples/input/site-v7.3dm 和 context 模式生成 examples/output/cli-context.png。
+退出码 1。CLI 状态数据库在当前沙盒只读，随后 app-server 初始化失败。
+CLI 未产出事件或图片。下面的真实成图由当前 Codex 会话读取 Skill 后，通过 shell 执行随附 Python 工具得到。
+
+第二次复测（独立克隆，原测试 Commit a68230055bab）：
+显式请求：使用 $macau-layer-atlas。读取本仓库的 SKILL.md，按其规则用 examples/input/site-v7.3dm 和 context 模式生成 cli-check/context.png。仅执行本地校验，不进行远程发布。
+模型连接先超时，切换传输方式后继续执行。CLI 读取 SKILL.md 并运行工具，出图命令退出码 0。PNG 与 T1 逐字节相同。codex-explicit.jsonl 摘录真实事件，包含 Skill 选用说明、规则读取和实际执行结果。

@@ -1,0 +1,6 @@
+{
+  "command": "python3 .agents/skills/macau-layer-atlas/scripts/render.py examples/input/site-v7.3dm context final-verify/context.png",
+  "stdout": "{\"mode\": \"context\", \"model\": \"examples/input/site-v7.3dm\", \"model_sha256\": \"d119e8d8b13116ec7436aab395a9404d4bad9d24262ecc2242184010719ef15f\", \"output\": \"final-verify/context.png\", \"output_sha256\": \"3eca7bb76dcb6810ec9ff4785a99bbeaf1da794f7cf9f12cc567c2e1884c3820\", \"size\": [1400, 1400], \"window_m\": [-315, -1525, 315, -895], \"faces\": {\"场地\": 41, \"water\": 14, \"绿化\": 85, \"建筑\": 212}, \"objects_without_cache\": {\"场地\": 0, \"water\": 0, \"绿化\": 0, \"建筑\": 0}}\n",
+  "stderr": "",
+  "exit_code": 0
+}

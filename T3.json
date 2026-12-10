@@ -1,0 +1,6 @@
+{
+  "command": "python3 .agents/skills/macau-layer-atlas/scripts/render.py examples/input/missing.3dm context final-verify/missing.png",
+  "stdout": "",
+  "stderr": "usage: render.py [-h] model {context,open} output\nrender.py: error: 需要現存的 .3dm 輸入模型\n",
+  "exit_code": 2
+}
